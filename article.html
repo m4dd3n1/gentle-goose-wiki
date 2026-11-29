@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Статья — Джентл Гусь</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html">ДЖЕНТЛ ГУСЬ <span>WIKI</span></a>
+    <label class="search">
+      <span>Поиск</span>
+      <input id="search" type="search" placeholder="Введите название статьи">
+    </label>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Навигация</h2>
+      <nav id="nav"></nav>
+    </aside>
+
+    <article class="content">
+      <div id="breadcrumbs" class="breadcrumbs"></div>
+      <div class="article-header">
+        <div>
+          <p id="category" class="eyebrow"></p>
+          <h1 id="title"></h1>
+        </div>
+        <button id="editButton" class="button" type="button">Редактировать</button>
+      </div>
+
+      <div id="article" class="article"></div>
+
+      <form id="editor" class="editor" hidden>
+        <label>
+          Заголовок
+          <input id="titleInput" required>
+        </label>
+        <label>
+          Содержание
+          <textarea id="textInput" rows="16"></textarea>
+        </label>
+        <div class="editor-actions">
+          <button class="button" type="submit">Сохранить</button>
+          <button id="cancelButton" class="button secondary" type="button">Отмена</button>
+        </div>
+      </form>
+    </article>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
